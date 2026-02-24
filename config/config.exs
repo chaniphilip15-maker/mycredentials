@@ -19,7 +19,8 @@ config :mycredentials, MycredentialsWeb.Endpoint,
     layout: false
   ],
   pubsub_server: Mycredentials.PubSub,
-  live_view: [signing_salt: "w8uXHuyQ"]
+  live_view: [signing_salt: "w8uXHuyQ"],
+  check_origin: ["http://localhost:4000"]
 
 # Configure the mailer
 #
