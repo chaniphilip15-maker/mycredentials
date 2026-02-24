@@ -1,0 +1,73 @@
+{
+  "_meta": {
+    "created_at": "2026-02-24T19:40:08.567571Z",
+    "name": "features",
+    "revision_id": "1771962008_bf311ef8",
+    "updated_at": "2026-02-24T19:40:08.567584Z",
+    "version": 1
+  },
+  "blockquote": {
+    "author": {
+      "avatar_url": "https://images.unsplash.com/photo-1509783236416-c9ad59bae472?ixlib=rb-=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80",
+      "name": "Maria Hill",
+      "role": "Marketing Manager"
+    },
+    "quote": "Vel ultricies morbi odio facilisi ultrices accumsan donec lacus purus. Lectus nibh ullamcorper ac dictum justo in euismod. Risus aenean ut elit massa."
+  },
+  "code_tabs": [
+    {
+      "active": true,
+      "filename": "Dockerfile"
+    },
+    {
+      "active": false,
+      "filename": "mix.ex"
+    },
+    {
+      "active": false,
+      "filename": "App.jsx"
+    },
+    {
+      "active": false,
+      "filename": ".gitignore"
+    }
+  ],
+  "cta": {
+    "href": "#",
+    "label": "Get started"
+  },
+  "eyebrow": "Technologies",
+  "features": [
+    {
+      "body": "Elixir, C#, Java, SQL, Typescript, Python.",
+      "icon": "code_bracket",
+      "title": "Languages."
+    },
+    {
+      "body": "Elixir Phoenix, React, Node.js, Django, Grails, Springboot.",
+      "icon": "cube",
+      "title": "Frameworks."
+    },
+    {
+      "body": "Docker, Kubernetes, CI/CD, AWS (EC2, S3).",
+      "icon": "server_stack",
+      "title": "Infrastructure."
+    },
+    {
+      "body": "PostgreSQL, Redis, MSSQL, Git, Jira.",
+      "icon": "wrench_screwdriver",
+      "title": "Tools/DBs."
+    }
+  ],
+  "layout": 12  ,
+  "lead": "I view languages and frameworks as tools to solve specific problems. My approach is centered on writing clean, maintainable code and choosing the most efficient stack to meet performance requirements and business goals.",
+  "screenshot_alt": "Product screenshot",
+  "screenshot_url": "https://tailwindcss.com/plus-assets/img/component-images/dark-project-app-screenshot.png",
+  "theme": {
+    "accent": {
+      "base": "#818cf8",
+      "hover": "#a5b4fc"
+    }
+  },
+  "title": "The \"Toolbox\""
+}

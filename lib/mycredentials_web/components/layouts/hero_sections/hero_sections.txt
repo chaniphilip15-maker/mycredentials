@@ -1,0 +1,19 @@
+.
+├── hero_component.ex
+├── hero_config.ex
+├── hero.md
+├── hero_sections.txt
+├── marketing_hero_section_10.html.heex
+├── marketing_hero_section_11.html.heex
+├── marketing_hero_section_12.html.heex
+├── marketing_hero_section_1.html.heex
+├── marketing_hero_section_2.html.heex
+├── marketing_hero_section_3.html.heex
+├── marketing_hero_section_4.html.heex
+├── marketing_hero_section_5.html.heex
+├── marketing_hero_section_6.html.heex
+├── marketing_hero_section_7.html.heex
+├── marketing_hero_section_8.html.heex
+└── marketing_hero_section_9.html.heex
+
+1 directory, 16 files

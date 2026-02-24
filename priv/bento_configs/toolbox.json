@@ -1,0 +1,61 @@
+{
+  "_meta": {
+    "created_at": "2026-02-24T19:25:07.171657Z",
+    "name": "toolbox",
+    "revision_id": "1771961107_58e72aa6",
+    "updated_at": "2026-02-24T19:25:07.171674Z",
+    "version": 1
+  },
+  "cells": [
+    {
+      "body": "Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui lorem cupidatat commodo.",
+      "col_span": null,
+      "corner": "l",
+      "custom_content": "phone_mockup",
+      "image_class": "size-full object-cover object-top",
+      "image_url": "https://tailwindcss.com/plus-assets/img/component-images/bento-03-mobile-friendly.png",
+      "label": "Languages",
+      "tag": null
+    },
+    {
+      "body": "Lorem ipsum, dolor sit amet consectetur adipisicing elit maiores impedit.",
+      "col_span": null,
+      "corner": "t",
+      "custom_content": null,
+      "image_class": "w-full max-lg:max-w-xs",
+      "image_url": "https://tailwindcss.com/plus-assets/img/component-images/dark-bento-03-performance.png",
+      "label": "Frameworks",
+      "tag": null
+    },
+    {
+      "body": "Morbi viverra dui mi arcu sed. Tellus semper adipiscing suspendisse semper morbi.",
+      "col_span": null,
+      "corner": null,
+      "custom_content": null,
+      "image_class": "h-[min(152px,40cqw)] object-cover",
+      "image_url": "https://tailwindcss.com/plus-assets/img/component-images/dark-bento-03-security.png",
+      "label": "Tools/DBs",
+      "tag": null
+    },
+    {
+      "body": "Sit quis amet rutrum tellus ullamcorper ultricies libero dolor eget sem sodales gravida.",
+      "col_span": null,
+      "corner": "r",
+      "custom_content": "code_editor",
+      "image_class": null,
+      "image_url": null,
+      "label": "Infrastructure",
+      "tag": null
+    }
+  ],
+  "eyebrow": "Technologies",
+  "heading_align": "center",
+  "layout": 1,
+  "theme": {
+    "accent": {
+      "base": "#818cf8",
+      "hover": "#a5b4fc"
+    }
+  },
+  "title": "The \"Toolbox\""
+}

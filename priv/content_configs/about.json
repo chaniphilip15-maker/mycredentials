@@ -1,0 +1,134 @@
+{
+  "_meta": {
+    "created_at": "2026-02-24T20:33:53.420223Z",
+    "name": "about",
+    "revision_id": "1771965233_dc57664c",
+    "updated_at": "2026-02-24T20:33:53.420263Z",
+    "version": 1
+  },
+  "article_figure": {
+    "caption": "Faucibus commodo massa rhoncus, volutpat.",
+    "image_url": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-1.2.1&auto=format&fit=facearea&w=1310&h=873&q=80&facepad=3"
+  },
+  "blockquote": {
+    "author": {
+      "avatar_url": "https://images.unsplash.com/photo-1502685104226-ee32379fefbe?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80",
+      "handle": "@brenna",
+      "name": "Brenna Goyette"
+    },
+    "caption": "Judith Rogers, CEO at Workcation",
+    "logo_url": "https://tailwindcss.com/plus-assets/img/logos/workcation-logo-white.svg",
+    "quote": "Vel ultricies morbi odio facilisi ultrices accumsan donec lacus purus. Lectus nibh ullamcorper ac dictum justo in euismod. Risus aenean ut elit massa."
+  },
+  "body_paragraphs": [
+    "Faucibus commodo massa rhoncus, volutpat. Dignissim sed eget risus enim. Mattis mauris semper sed amet vitae sed turpis id. Id dolor praesent donec est. Odio penatibus risus viverra tellus varius sit neque erat velit.",
+    "Et vitae blandit facilisi magna lacus commodo. Vitae sapien duis odio id et. Id blandit molestie auctor fermentum dignissim. Lacus diam tincidunt ac cursus in vel. Mauris varius vulputate et ultrices hac adipiscing egestas."
+  ],
+  "check_list": [
+    {
+      "body": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit perferendis suscipit eaque, iste dolor cupiditate blanditiis ratione.",
+      "icon": "check_circle",
+      "title": "Data types."
+    },
+    {
+      "body": "Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui lorem cupidatat commodo.",
+      "icon": "check_circle",
+      "title": "Loops."
+    },
+    {
+      "body": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis.",
+      "icon": "check_circle",
+      "title": "Events."
+    }
+  ],
+  "cta": {
+    "href": "#",
+    "label": "Get started",
+    "style": "button"
+  },
+  "eyebrow": "Deploy faster",
+  "feature_list": [
+    {
+      "body": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit perferendis suscipit eaque, iste dolor cupiditate blanditiis ratione.",
+      "icon": "cloud_upload",
+      "title": "Push to deploy."
+    },
+    {
+      "body": "Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui lorem cupidatat commodo.",
+      "icon": "padlock",
+      "title": "SSL certificates."
+    },
+    {
+      "body": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis.",
+      "icon": "server_stack",
+      "title": "Database backups."
+    }
+  ],
+  "layout": 7,
+  "lead": "Aliquet nec orci mattis amet quisque ullamcorper neque, nibh sem. At arcu, sit dui mi, nibh dui, diam eget aliquam. Quisque id at vitae feugiat egestas.",
+  "mission": {
+    "heading": "Our mission",
+    "paragraphs": [
+      "Faucibus commodo massa rhoncus, volutpat. Dignissim sed eget risus enim. Mattis mauris semper sed amet vitae sed turpis id. Id dolor praesent donec est.",
+      "Et vitae blandit facilisi magna lacus commodo. Vitae sapien duis odio id et. Id blandit molestie auctor fermentum dignissim."
+    ]
+  },
+  "numbers_heading": "The numbers",
+  "photo_mosaic": [
+    "https://images.unsplash.com/photo-1590650516494-0c8e4a4dd67e?auto=format&fit=crop&crop=center&w=560&h=560&q=90",
+    "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&crop=left&w=560&h=560&q=90",
+    "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&crop=left&w=560&h=560&q=90",
+    "https://images.unsplash.com/photo-1598257006458-087169a1f08d?auto=format&fit=crop&crop=center&w=560&h=560&q=90"
+  ],
+  "screenshot_alt": "",
+  "screenshot_url": "https://tailwindcss.com/plus-assets/img/component-images/dark-project-app-screenshot.png",
+  "second_subheading": {
+    "body_paragraphs": [
+      "Purus morbi dignissim senectus mattis adipiscing. Amet, massa quam varius orci dapibus volutpat cras. In amet eu ridiculus leo sodales cursus tristique.",
+      "Faucibus commodo massa rhoncus, volutpat. Dignissim sed eget risus enim. Mattis mauris semper sed amet vitae sed turpis id."
+    ],
+    "title": "Everything you need to get up and running"
+  },
+  "side_photo_url": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&crop=focalpoint&fp-x=.4&w=2560&h=3413&q=80",
+  "stats": [
+    {
+      "label": "Raised",
+      "value": "$150M"
+    },
+    {
+      "label": "Companies",
+      "value": "30K"
+    },
+    {
+      "label": "Deals Closed",
+      "value": "1.5M"
+    },
+    {
+      "label": "Leads Generated",
+      "value": "200M"
+    }
+  ],
+  "stats_style": "large",
+  "subheading": {
+    "body": "Id orci tellus laoreet id ac. Dolor, aenean leo, ac etiam consequat in. Convallis arcu ipsum urna nibh. Pharetra, euismod vitae interdum mauris enim, consequat vulputate nibh.",
+    "title": "No server? No problem."
+  },
+  "theme": {
+    "accent": {
+      "base": "#818cf8",
+      "hover": "#a5b4fc"
+    }
+  },
+  "title": "A better workflow",
+  "trailing_paragraph": "Et vitae blandit facilisi magna lacus commodo. Vitae sapien duis odio id et. Id blandit molestie auctor fermentum dignissim. Lacus diam tincidunt ac cursus in vel.",
+  "two_col_prose": [
+    [
+      "Faucibus commodo massa rhoncus, volutpat. Dignissim sed eget risus enim. Mattis mauris semper sed amet vitae sed turpis id. Id dolor praesent donec est. Odio penatibus risus viverra tellus varius sit neque erat velit.",
+      "Et vitae blandit facilisi magna lacus commodo. Vitae sapien duis odio id et. Id blandit molestie auctor fermentum dignissim."
+    ],
+    [
+      "Erat pellentesque dictumst ligula porttitor risus eget et eget. Ultricies tellus felis id dignissim eget. Est augue maecenas risus nulla ultrices congue nunc tortor.",
+      "Et vitae blandit facilisi magna lacus commodo. Vitae sapien duis odio id et. Id blandit molestie auctor fermentum dignissim. Lacus diam tincidunt ac cursus in vel."
+    ]
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "_meta": {
+    "created_at": "2026-02-24T18:57:26.905873Z",
+    "name": "homepage",
+    "revision_id": "1771959446_383a86c6",
+    "updated_at": "2026-02-24T18:57:26.905888Z",
+    "version": 1
+  },
+  "badge": {
+    "link_href": "#",
+    "link_text": "Read more",
+    "text": "More about who i am"
+  },
+  "layout": 10,
+  "media": {
+    "bg_image_url": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2830&q=80&blend=111827&sat=-100&exp=15&blend-mode=multiply",
+    "mobile_screenshot_url": "https://tailwindcss.com/plus-assets/img/component-images/mobile-app-screenshot.png",
+    "photo_10_url": "https://images.unsplash.com/photo-1483389127117-b6a2102724ae?ixlib=rb-4.0.3&auto=format&fit=crop&w=1587&q=80",
+    "photo_12_url": "https://images.unsplash.com/photo-1567532900872-f4e906cbf06a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1280&q=80",
+    "photo_9_url": "https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?ixlib=rb-4.0.3&auto=format&fit=crop&w=2102&q=80",
+    "photo_grid": [
+      "https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&h=528&q=80",
+      "https://images.unsplash.com/photo-1485217988980-11786ced9454?ixlib=rb-4.0.3&auto=format&fit=crop&h=528&q=80",
+      "https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&h=528&q=80",
+      "https://images.unsplash.com/photo-1670272504528-790c24957dda?ixlib=rb-4.0.3&auto=format&fit=crop&h=528&q=80",
+      "https://images.unsplash.com/photo-1670272505284-8faba1c31f7d?ixlib=rb-4.0.3&auto=format&fit=crop&h=528&q=80"
+    ],
+    "screenshot_alt": "App screenshot",
+    "screenshot_url": "https://tailwindcss.com/plus-assets/img/component-images/dark-project-app-screenshot.png"
+  },
+  "nav": {
+    "links": [
+      {
+        "href": "#",
+        "label": "Product"
+      },
+      {
+        "href": "#",
+        "label": "Features"
+      },
+      {
+        "href": "#",
+        "label": "Marketplace"
+      },
+      {
+        "href": "#",
+        "label": "Company"
+      }
+    ],
+    "login": {
+      "href": "#",
+      "label": "Log in"
+    },
+    "logo_alt": "Your Company",
+    "logo_url": "https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500",
+    "show": false
+  },
+  "primary_cta": {
+    "href": "#",
+    "text": "Get started"
+  },
+  "secondary_cta": {
+    "href": "#",
+    "text": "Learn more"
+  },
+  "subtitle": "I build scalable, maintainable software that solves real-world business problems. Currently focused on optimizing website development to improve user experience and deployment speed",
+  "theme": {
+    "accent": {
+      "base": "#6366f1",
+      "hover": "#818cf8",
+      "outline": "#6366f1"
+    },
+    "gradient": {
+      "bottom": {
+        "direction": "to top right",
+        "from": "#ff80b5",
+        "opacity": "0.30",
+        "to": "#9089fc"
+      },
+      "top": {
+        "direction": "to top right",
+        "from": "#ff80b5",
+        "opacity": "0.30",
+        "to": "#9089fc"
+      }
+    },
+    "ring": {
+      "base": "rgba(255,255,255,0.10)",
+      "hover": "rgba(255,255,255,0.20)"
+    },
+    "text": {
+      "badge": "#9ca3af",
+      "secondary_cta": "#ffffff",
+      "subtitle": "#9ca3af",
+      "title": "#ffffff"
+    }
+  },
+  "title": "Philip Chani |> Full-Stack Engineer"
+}
