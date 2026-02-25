@@ -21,8 +21,8 @@
     "quote": "Vel ultricies morbi odio facilisi ultrices accumsan donec lacus purus. Lectus nibh ullamcorper ac dictum justo in euismod. Risus aenean ut elit massa."
   },
   "body_paragraphs": [
-    "Faucibus commodo massa rhoncus, volutpat. Dignissim sed eget risus enim. Mattis mauris semper sed amet vitae sed turpis id. Id dolor praesent donec est. Odio penatibus risus viverra tellus varius sit neque erat velit.",
-    "Et vitae blandit facilisi magna lacus commodo. Vitae sapien duis odio id et. Id blandit molestie auctor fermentum dignissim. Lacus diam tincidunt ac cursus in vel. Mauris varius vulputate et ultrices hac adipiscing egestas."
+    "While others write code to solve what's in front of them, I write code to solve what's coming next. I don't just build APIs — I build systems that make the next API unnecessary. That's not a technique. That's how I think.",
+    "I grew up in Lusaka, Zambia, which means I learned early that resources are finite and cleverness is not optional. You don't waste what you have. You make it work harder. That principle lives in every line of code I write."
   ],
   "check_list": [
     {
@@ -46,31 +46,17 @@
     "label": "Get started",
     "style": "button"
   },
-  "eyebrow": "Deploy faster",
+  "eyebrow": "About Me",
   "feature_list": [
-    {
-      "body": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores impedit perferendis suscipit eaque, iste dolor cupiditate blanditiis ratione.",
-      "icon": "cloud_upload",
-      "title": "Push to deploy."
-    },
-    {
-      "body": "Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui lorem cupidatat commodo.",
-      "icon": "padlock",
-      "title": "SSL certificates."
-    },
-    {
-      "body": "Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus. Et magna sit morbi lobortis.",
-      "icon": "server_stack",
-      "title": "Database backups."
-    }
+    
   ],
-  "layout": 7,
-  "lead": "Aliquet nec orci mattis amet quisque ullamcorper neque, nibh sem. At arcu, sit dui mi, nibh dui, diam eget aliquam. Quisque id at vitae feugiat egestas.",
+  "layout": 1,
+  "lead": "I am a builder who thinks before he builds.",
   "mission": {
     "heading": "Our mission",
     "paragraphs": [
-      "Faucibus commodo massa rhoncus, volutpat. Dignissim sed eget risus enim. Mattis mauris semper sed amet vitae sed turpis id. Id dolor praesent donec est.",
-      "Et vitae blandit facilisi magna lacus commodo. Vitae sapien duis odio id et. Id blandit molestie auctor fermentum dignissim."
+      "While others write code to solve what's in front of them, I write code to solve what's coming next. I don't just build APIs — I build systems that make the next API unnecessary. That's not a technique. That's how I think.",
+      "11Et vitae blandit facilisi magna lacus commodo. Vitae sapien duis odio id et. Id blandit molestie auctor fermentum dignissim."
     ]
   },
   "numbers_heading": "The numbers",
@@ -110,8 +96,8 @@
   ],
   "stats_style": "large",
   "subheading": {
-    "body": "Id orci tellus laoreet id ac. Dolor, aenean leo, ac etiam consequat in. Convallis arcu ipsum urna nibh. Pharetra, euismod vitae interdum mauris enim, consequat vulputate nibh.",
-    "title": "No server? No problem."
+    "body": "Anyone can solve the problem. I solve the pattern.",
+    "title": "Built to Never Repeat Itself."
   },
   "theme": {
     "accent": {
@@ -119,8 +105,8 @@
       "hover": "#a5b4fc"
     }
   },
-  "title": "A better workflow",
-  "trailing_paragraph": "Et vitae blandit facilisi magna lacus commodo. Vitae sapien duis odio id et. Id blandit molestie auctor fermentum dignissim. Lacus diam tincidunt ac cursus in vel.",
+  "title": "Who I Am",
+  "trailing_paragraph": "I work in Elixir and Phoenix — not because it's popular, but because it's right for what I'm building. I'm not chasing trends. I'm building foundations. My goal has never been to impress anyone. It's to build something solid enough that I never have to worry again. A steady income. A paid off house. A quiet life chosen deliberately, not settled for. That kind of life isn't built by chasing excitement — it's built by showing up and finishing what you start. I've had periods of drift. I know what it feels like to have the skill but lose the thread. I'm not ashamed of that. It taught me that discipline isn't about motivation — it's about systems. And systems are what I'm good at. I am not the loudest developer in the room. But I am the one who understood the problem before anyone else started typing.",
   "two_col_prose": [
     [
       "Faucibus commodo massa rhoncus, volutpat. Dignissim sed eget risus enim. Mattis mauris semper sed amet vitae sed turpis id. Id dolor praesent donec est. Odio penatibus risus viverra tellus varius sit neque erat velit.",

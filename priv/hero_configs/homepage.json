@@ -15,7 +15,7 @@
   "media": {
     "bg_image_url": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2830&q=80&blend=111827&sat=-100&exp=15&blend-mode=multiply",
     "mobile_screenshot_url": "https://tailwindcss.com/plus-assets/img/component-images/mobile-app-screenshot.png",
-    "photo_10_url": "https://images.unsplash.com/photo-1483389127117-b6a2102724ae?ixlib=rb-4.0.3&auto=format&fit=crop&w=1587&q=80",
+    "photo_10_url": "http://localhost:4000/api/images/PhilipChani.jpeg",
     "photo_12_url": "https://images.unsplash.com/photo-1567532900872-f4e906cbf06a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1280&q=80",
     "photo_9_url": "https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?ixlib=rb-4.0.3&auto=format&fit=crop&w=2102&q=80",
     "photo_grid": [
@@ -95,5 +95,5 @@
       "title": "#ffffff"
     }
   },
-  "title": "Philip Chani |> Full-Stack Engineer"
+  "title": "Philip Chani | Full-Stack Engineer"
 }

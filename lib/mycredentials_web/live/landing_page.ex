@@ -7,6 +7,8 @@ defmodule MycredentialsWeb.LandingPage do
       <.live_component module={MycredentialsWeb.HeroComponent} id="hero" config_name="homepage" />
       <.live_component module={MycredentialsWeb.FeatureComponent} id="features" config_name="features" />
       <.live_component module={MycredentialsWeb.ContentComponent} id="content" config_name="about" />
+      <.live_component module={MycredentialsWeb.FeatureComponent} id="impact" config_name="impact" />
+
     """
   end
 
